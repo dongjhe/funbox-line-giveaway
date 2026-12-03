@@ -62,6 +62,21 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
         { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/QCnSiQa' },
       ],
     },
+    {
+      store: 'Funbox 三越站前店',
+      storeUrl: 'https://line.me/R/ti/p/@631ovgxp',
+      startTime: '抽選/購買時間：2026/12/04 11:00~2026/12/05 21:00',
+      items: [
+        {
+          name: 'BX-54 凱旋極神 0-70LP',
+          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8XJ2CTSKH1T4M927Y7G6QNW',
+        },
+        {
+          name: 'CX-20 豪華改造組C',
+          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8XHZ4AKFZCA8BJF5HJS9QHN',
+        },
+      ],
+    },
   ],
   新北市: [
     {
@@ -87,34 +102,50 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
   桃園市: [
     {
       store: 'Funbox－桃園站前',
-      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      startTime: '抽選/購買時間：2026/12/04 11:00~2026/12/05 21:00',
       items: [
-        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/U2TNZl2' },
-        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/8prz5TE' },
+        {
+          name: 'BX-54 凱旋極神 0-70LP',
+          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8RQ6FFNWAS1NFHZXRCS2YCQ',
+        },
+        {
+          name: 'CX-20 豪華改造組C',
+          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8RQ4AW90G2P5KYXESMZWZTR',
+        },
       ],
     },
   ],
   新竹市: [
     {
       store: 'Funbox－新竹遠東',
-      startTime: '抽選/購買日期：2026/12/04～2026/12/05；櫃台結帳時間：每日 11:00～21:00',
+      startTime: '抽選/購買時間：2026/12/04 11:00~2026/12/05 21:00',
       items: [
-        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/8bMUbY0' },
-        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/paI6XQ9' },
+        {
+          name: 'BX-54 凱旋極神 0-70LP',
+          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8RKD5FAVV29ZSA5M60A6RV3',
+        },
+        {
+          name: 'CX-20 豪華改造組C',
+          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8RKA7CW232PC3K9NR482NEA',
+        },
       ],
     },
   ],
-  新竹縣: [
-  ],
-  苗栗縣: [
-  ],
+  新竹縣: [],
+  苗栗縣: [],
   台中市: [
     {
       store: 'Funbox－豐原太平洋',
-      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      startTime: '抽選/購買時間：2026/12/04 11:00~2026/12/05 21:00',
       items: [
-        { name: 'BX-54 凱旋極神', url: 'https://lin.ee/QPe5zoF' },
-        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/n7WDsWs' },
+        {
+          name: 'BX-54 凱旋極神 0-70LP',
+          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8V4D87ZQWD5ZJZKS9Z2YVFB',
+        },
+        {
+          name: 'CX-20 豪華改造組C',
+          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8V4ABFM5N24CTH9G771B02M',
+        },
       ],
     },
     {
@@ -127,15 +158,35 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
     },
     {
       store: 'Funbox－台中港三井',
-      startTime: '抽選時間：2026/12/04 11:00～2026/12/05 20:30',
+      startTime: '抽選/購買時間：2026/12/04 11:00~2026/12/05 20:30',
       items: [
-        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/Y49M9pQ' },
-        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/9fohUlZ' },
+        {
+          name: 'CX-20 豪華改造組C',
+          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8X8D6QPKB649JXANEJZSBR8',
+        },
+        {
+          name: 'BX-54 凱旋極神 0-70LP',
+          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8X8GMJZDH0TRJHD2YB3B5H5',
+        },
+      ],
+    },
+    {
+      store: 'Funbox 台中三越店',
+      storeUrl: 'https://line.me/R/ti/p/@833rhkmr',
+      startTime: '抽選/購買時間：2026/12/04 11:00~2026/12/05 21:00',
+      items: [
+        {
+          name: 'BX-54 凱旋極神 0-70LP',
+          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8X9C0NR4W99C2TWQJ3D4GQA',
+        },
+        {
+          name: 'CX-20 豪華改造組C',
+          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8X9FQYPPVA8C20X5X81A21B',
+        },
       ],
     },
   ],
-  彰化縣: [
-  ],
+  彰化縣: [],
   雲林縣: [
     {
       store: '來玩聚－斗六家樂福',
@@ -146,23 +197,34 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
       ],
     },
   ],
-  嘉義市: [
-  ],
+  嘉義市: [],
   台南市: [
     {
       store: 'Funbox－台南遠百',
-      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      startTime: '抽選/購買時間：2026/12/04 11:00~2026/12/05 21:00',
       items: [
-        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/QA9KITw' },
-        { name: 'CX-20 豪華改造組', url: 'https://lin.ee/993Uxru' },
+        {
+          name: 'CX-20 豪華改造組',
+          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8XFJY3KC54ME5Y4A0XKT7D3',
+        },
+        {
+          name: 'BX-54 凱旋極神 0-70LP',
+          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8XFRRQ2TBWTCK2WMXFQ3VJC',
+        },
       ],
     },
     {
       store: 'Funbox－台南三井',
-      startTime: '抽選時間：2026/12/04 11:00～2026/12/05 20:30',
+      startTime: '抽選/購買時間：2026/12/04 11:00~2026/12/05 20:30',
       items: [
-        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/YguEzzl' },
-        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/7cgUKhC' },
+        {
+          name: 'BX-54 凱旋極神 0-70LP',
+          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8XFSH5A96DCT6XDJEB3ET7C',
+        },
+        {
+          name: 'CX-20 豪華改造組C',
+          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8XFMJVWDJV22FA8RAS1SSAY',
+        },
       ],
     },
     {
@@ -207,13 +269,18 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
   台東縣: [
     {
       store: 'Funbox－台東秀泰',
-      startTime: '抽選時間：2026/12/04 11:00～2026/12/05 21:00',
+      startTime: '抽選/購買時間：2026/12/04 11:00~2026/12/05 21:00',
       items: [
-        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/pvHeH3E' },
-        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/XKdDbYp' },
+        {
+          name: 'CX-20 豪華改造組C',
+          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8XEDWJWAH3SXWHVSQ9MV8SX',
+        },
+        {
+          name: 'BX-54 凱旋極神 0-70LP',
+          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8XEGKJ2TJZ8S252FAMVQQH2',
+        },
       ],
     },
   ],
-  澎湖縣: [
-  ],
+  澎湖縣: [],
 };
