@@ -77,6 +77,54 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
         },
       ],
     },
+    {
+      store: 'Funbox－新光三越站前店',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/qv5rcVN' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/oS8XeoS' },
+      ],
+    },
+    {
+      store: 'Funbox－天母SOGO',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/9wf803S' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/TnLGMiuM' },
+      ],
+    },
+    {
+      store: 'Funbox－信義新天地A8館',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/XEnB0Qw' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/Xmp01QK' },
+      ],
+    },
+    {
+      store: 'Funbox－天母三越',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/WVaIV4v' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/NTblQaS' },
+      ],
+    },
+    {
+      store: 'Funbox－遠百信義A13',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/wu7LovDT' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/Sl9AxvH' },
+      ],
+    },
+    {
+      store: 'Funbox－台北大巨蛋',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/xN5k7AQ' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/qTrOxzd9' },
+      ],
+    },
   ],
   新北市: [
     {
@@ -85,6 +133,55 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
       items: [
         { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/ZaZ7S4H' },
         { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/tMu3Vs6' },
+      ],
+    },
+    {
+      store: 'Funbox－板橋遠百中山店',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/71lyBUp' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/vGBAFG6' },
+      ],
+    },
+    {
+      store: 'Funbox－中和環球',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/YNZarhZ' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/UvK10mZ' },
+      ],
+    },
+    {
+      store: 'Funbox&Sanrio－板橋大遠百',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/SFPfO7w' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/SVNMeQ0' },
+      ],
+    },
+    {
+      store: 'Funbox－淡水禮萊廣場店',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00（閉店前一小時截止）',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/OFtybX3' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/voHxeF0' },
+      ],
+    },
+    {
+      store: 'Funbox－宏匯廣場',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/X8eUkDl' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/ox5YlZT' },
+      ],
+    },
+    {
+      store: 'Funbox－新店裕隆城',
+      startTime:
+        '抽選開放：2026/12/04 11:00；購買資格券有效期間：2026/12/04 11:00～22:00、2026/12/05 11:00～21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/uBNp2h0' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/p8LHFlu' },
       ],
     },
   ],
@@ -102,32 +199,36 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
   桃園市: [
     {
       store: 'Funbox－桃園站前',
-      startTime: '抽選/購買時間：2026/12/04 11:00~2026/12/05 21:00',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
       items: [
-        {
-          name: 'BX-54 凱旋極神 0-70LP',
-          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8RQ6FFNWAS1NFHZXRCS2YCQ',
-        },
-        {
-          name: 'CX-20 豪華改造組C',
-          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8RQ4AW90G2P5KYXESMZWZTR',
-        },
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/U2TNZl2' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/8prz5TE' },
+      ],
+    },
+    {
+      store: 'Funbox－桃園環球A19',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/Ud543uJ' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/Saz4e3O' },
       ],
     },
   ],
   新竹市: [
     {
       store: 'Funbox－新竹遠東',
-      startTime: '抽選/購買時間：2026/12/04 11:00~2026/12/05 21:00',
+      startTime: '抽選/購買日期：2026/12/04～2026/12/05；櫃台結帳時間：每日 11:00～21:00',
       items: [
-        {
-          name: 'BX-54 凱旋極神 0-70LP',
-          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8RKD5FAVV29ZSA5M60A6RV3',
-        },
-        {
-          name: 'CX-20 豪華改造組C',
-          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8RKA7CW232PC3K9NR482NEA',
-        },
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/8bMUbY0' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/paI6XQ9' },
+      ],
+    },
+    {
+      store: 'Funbox－新竹遠雄湳雅',
+      startTime: '抽選日期：2026/12/04～2026/12/05（開始時間待公告）',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/Yb8OkpK' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/OnyNr9f' },
       ],
     },
   ],
@@ -136,16 +237,10 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
   台中市: [
     {
       store: 'Funbox－豐原太平洋',
-      startTime: '抽選/購買時間：2026/12/04 11:00~2026/12/05 21:00',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
       items: [
-        {
-          name: 'BX-54 凱旋極神 0-70LP',
-          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8V4D87ZQWD5ZJZKS9Z2YVFB',
-        },
-        {
-          name: 'CX-20 豪華改造組C',
-          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8V4ABFM5N24CTH9G771B02M',
-        },
+        { name: 'BX-54 凱旋極神', url: 'https://lin.ee/QPe5zoF' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/n7WDsWs' },
       ],
     },
     {
@@ -158,16 +253,10 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
     },
     {
       store: 'Funbox－台中港三井',
-      startTime: '抽選/購買時間：2026/12/04 11:00~2026/12/05 20:30',
+      startTime: '抽選時間：2026/12/04 11:00～2026/12/05 20:30',
       items: [
-        {
-          name: 'CX-20 豪華改造組C',
-          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8X8D6QPKB649JXANEJZSBR8',
-        },
-        {
-          name: 'BX-54 凱旋極神 0-70LP',
-          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8X8GMJZDH0TRJHD2YB3B5H5',
-        },
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/Y49M9pQ' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/9fohUlZ' },
       ],
     },
     {
@@ -185,6 +274,14 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
         },
       ],
     },
+    {
+      store: 'Funbox－台中中友',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/vUh4LYI' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/Q31sVF0' },
+      ],
+    },
   ],
   彰化縣: [],
   雲林縣: [
@@ -197,34 +294,41 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
       ],
     },
   ],
-  嘉義市: [],
+  嘉義市: [
+    {
+      store: 'Funbox－嘉義遠東',
+      startTime:
+        '抽選資格時間：2026/12/04 11:00～2026/12/05 20:30；購買時間：12/4 11:00～21:30、12/5 11:00～20:30',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/Zfwj0MW' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/PIRtGqP' },
+      ],
+    },
+    {
+      store: 'Funbox－嘉義三越',
+      startTime:
+        '抽選開放：2026/12/04 11:00；購買資格券有效期間：12/4 11:00～22:00、12/5 11:00～21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/xGtLna7' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/6cQESZS' },
+      ],
+    },
+  ],
   台南市: [
     {
       store: 'Funbox－台南遠百',
-      startTime: '抽選/購買時間：2026/12/04 11:00~2026/12/05 21:00',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
       items: [
-        {
-          name: 'CX-20 豪華改造組',
-          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8XFJY3KC54ME5Y4A0XKT7D3',
-        },
-        {
-          name: 'BX-54 凱旋極神 0-70LP',
-          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8XFRRQ2TBWTCK2WMXFQ3VJC',
-        },
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/QA9KITw' },
+        { name: 'CX-20 豪華改造組', url: 'https://lin.ee/993Uxru' },
       ],
     },
     {
       store: 'Funbox－台南三井',
-      startTime: '抽選/購買時間：2026/12/04 11:00~2026/12/05 20:30',
+      startTime: '抽選時間：2026/12/04 11:00～2026/12/05 20:30',
       items: [
-        {
-          name: 'BX-54 凱旋極神 0-70LP',
-          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8XFSH5A96DCT6XDJEB3ET7C',
-        },
-        {
-          name: 'CX-20 豪華改造組C',
-          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8XFMJVWDJV22FA8RAS1SSAY',
-        },
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/YguEzzl' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/7cgUKhC' },
       ],
     },
     {
@@ -245,6 +349,86 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
         { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/zPduZK4' },
       ],
     },
+    {
+      store: 'Funbox－高雄漢神',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/s9mh8PP' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/vs22InI' },
+      ],
+    },
+    {
+      store: 'Funbox－高雄SOGO',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/s1S2CeR' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/tZEr5Vl' },
+      ],
+    },
+    {
+      store: 'Funbox－高雄大遠百',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/QjE1o6p' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/Z3rirzr' },
+      ],
+    },
+    {
+      store: 'Funbox－漢神巨蛋',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/rN3BRt6' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/xn3wBX2' },
+      ],
+    },
+    {
+      store: 'Funbox－夢時代二館',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/tKj1DW7' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/8oC9NXn' },
+      ],
+    },
+    {
+      store: 'Funbox－義享天地',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/VVM2FNW' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/UZDpkru' },
+      ],
+    },
+    {
+      store: 'Funbox－大魯閣新光',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/T9d4xtg' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/8ZtErs1' },
+      ],
+    },
+    {
+      store: '來玩聚－新楠店',
+      startTime: '抽選/購買時間：2026/12/04 10:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/58Q07V4' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/wOssFZG' },
+      ],
+    },
+    {
+      store: '來玩聚－楠梓家樂福',
+      startTime: '抽選/購買時間：2026/12/04 10:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/rBGnj1r' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/zLUY77C' },
+      ],
+    },
+    {
+      store: '來玩聚－鳳山家樂福',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/td3YhrA' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/sTNVsBz' },
+      ],
+    },
   ],
   屏東縣: [
     {
@@ -253,6 +437,22 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
       items: [
         { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/S3HfB31' },
         { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/Yf6OnpX' },
+      ],
+    },
+    {
+      store: 'Funbox－屏東太平洋',
+      startTime: '抽選時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神', url: 'https://lin.ee/PKYZT66' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/ZnmkjOT' },
+      ],
+    },
+    {
+      store: 'Funbox－屏東環球',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/Qar4jlB' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/8PDdZtj' },
       ],
     },
   ],
@@ -269,16 +469,10 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
   台東縣: [
     {
       store: 'Funbox－台東秀泰',
-      startTime: '抽選/購買時間：2026/12/04 11:00~2026/12/05 21:00',
+      startTime: '抽選時間：2026/12/04 11:00～2026/12/05 21:00',
       items: [
-        {
-          name: 'CX-20 豪華改造組C',
-          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8XEDWJWAH3SXWHVSQ9MV8SX',
-        },
-        {
-          name: 'BX-54 凱旋極神 0-70LP',
-          url: 'https://liff.line.me/1654883387-DxN9w07M/c/01M8XEGKJ2TJZ8S252FAMVQQH2',
-        },
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/pvHeH3E' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/XKdDbYp' },
       ],
     },
   ],
