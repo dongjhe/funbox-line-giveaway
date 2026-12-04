@@ -380,6 +380,14 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
         { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/TeutJZF' },
       ],
     },
+    {
+      store: 'Funbox－台南新天地',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/q0RjjYG' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/xwJnxAM' },
+      ],
+    },
   ],
   高雄市: [
     {
