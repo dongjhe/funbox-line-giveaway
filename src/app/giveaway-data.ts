@@ -316,7 +316,16 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
       ],
     },
   ],
-  彰化縣: [],
+  彰化縣: [
+    {
+      store: '來玩聚－員林店',
+      startTime: '抽選/購買時間：2026/12/04 10:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神', url: 'https://lin.ee/ptdHu3D' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/zeXNr4n' },
+      ],
+    },
+  ],
   雲林縣: [
     {
       store: '來玩聚－斗六家樂福',
