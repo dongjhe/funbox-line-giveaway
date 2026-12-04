@@ -325,6 +325,14 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
         { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/zeXNr4n' },
       ],
     },
+    {
+      store: '來玩聚－彰化店',
+      startTime: '抽選/購買時間：2026/12/04 10:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神', url: 'https://lin.ee/RzJeEjS' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/5Fq0MPth' },
+      ],
+    },
   ],
   雲林縣: [
     {
