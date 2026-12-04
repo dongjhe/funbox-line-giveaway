@@ -206,6 +206,26 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
   ],
   桃園市: [
     {
+      store: 'Funbox－桃園環球A8',
+      storeUrl: 'https://line.me/R/ti/p/@lae4656h',
+      startTime:
+        '抽選時間：2026/12/04 11:00～2026/12/05 21:00（抽完為止）｜購買資格時間：12/04 11:00～21:00、12/05 11:00～21:00',
+      items: [
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/zkZbjcR' },
+        { name: 'BX-54 凱旋極神 0-70LP', url: 'https://lin.ee/Yz42rHb' },
+      ],
+    },
+    {
+      store: 'Funbox－桃園台茂店',
+      storeUrl: 'https://line.me/R/ti/p/@504tdsbb',
+      startTime:
+        '抽選/購買資格券抽籤期間：2026/12/04 11:00～2026/12/05 21:30（逾時恕不受理，請於營業時間內來店購買）',
+      items: [
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/qke1C8o' },
+        { name: 'BX-54 凱旋極神 0-70LP', url: 'https://lin.ee/6HO7Del' },
+      ],
+    },
+    {
       store: 'Funbox－桃園站前',
       startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
       items: [
