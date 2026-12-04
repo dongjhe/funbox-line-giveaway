@@ -276,6 +276,14 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
         { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/OKIxAS1' },
       ],
     },
+    {
+      store: 'FunBox－享平方店',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/SWrxTgW' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/PP7StZS' },
+      ],
+    },
   ],
   苗栗縣: [],
   台中市: [
@@ -340,6 +348,14 @@ export const GIVEAWAYS: Record<string, StoreGiveaway[]> = {
       items: [
         { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/NumzNqR' },
         { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/zlcWTlUR' },
+      ],
+    },
+    {
+      store: 'Funbox－麗寶一期',
+      startTime: '抽選/購買時間：2026/12/04 11:00～2026/12/05 21:00',
+      items: [
+        { name: 'BX-54 凱旋極神0-70LP', url: 'https://lin.ee/o7fFACt' },
+        { name: 'CX-20 豪華改造組C', url: 'https://lin.ee/y6iJ00g' },
       ],
     },
   ],
